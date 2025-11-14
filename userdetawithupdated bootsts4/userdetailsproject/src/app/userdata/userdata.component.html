@@ -1,0 +1,40 @@
+<div class="container">
+
+              <div class="form-group">
+                <input type="text"   placeholder ="search" class="form-control" [(ngModel)]="filtersearch" >
+               
+              <!-- <button type="button" class="btn btn-primary" (click)="search()" >Search</button> -->
+            </div>
+
+             
+
+    <div class="table-responsive ">
+        <table class="table table-hover table-striped ">
+          
+            <thead class="thead-dark">
+                <tr>
+                  <th scope="col">USER NAME</th>
+                  <th scope="col">PASSWORD</th>
+                  <th scope="col">GMAIL</th>
+                  <th scope="col">OPTIONS</th>
+                </tr>
+              </thead>
+              <tbody>
+                                                 <!-- pipename -->
+                <tr *ngFor="let user of users | searchfilter : filtersearch " >
+                    <td class="table-secondary">{{ user.userName }}</td>
+                    <td class="table-secondary">{{ user.password }}</td>
+                    <td class="table-secondary">{{ user.email }}</td>
+                    <td class="table-light">
+                     <button type="button" class="btn btn-success" (click)="editUserData(user.id)">Edit</button>
+                    <button type="button" class="btn btn-primary" (click)="deleteUser(user.id)">Delete</button>
+                    </td>
+        </tr>
+                </tbody>
+        </table>
+        
+      </div>
+</div>
+<!-- | searchfilter : filtersearch -->
+<!-- [(ngModel)] = "filtersearch" -->
+

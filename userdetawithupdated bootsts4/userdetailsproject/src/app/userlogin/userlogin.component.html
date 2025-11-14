@@ -1,0 +1,49 @@
+<div class="container">
+  <div class="alert alert-danger" *ngIf="errormessage">
+
+    {{errormessage}}
+  
+  </div>
+    <form [formGroup]="loginform" (ngSubmit)="loginOnSubmit()">
+            <div>
+              <div class="form-group">
+                <label>User Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  formControlName="userName"
+                  autocomplete="off"
+                  placeholder="User Name"
+                />
+                <div *ngIf="username.invalid && (username.touched || username.dirty)">
+               <span class="error" *ngIf="username.errors?.required"> User Name is Required!!</span>
+               
+              </div>
+            </div>
+           
+    
+            
+              <div class="form-group">
+                <label>Password</label>
+                <input
+                  type="password"
+                  class="form-control"
+                  formControlName="password"
+                  autocomplete="off"
+                  placeholder="Password"
+                 
+                   />
+                   <div *ngIf="password.invalid && (password.touched || password.dirty)">
+                    <span class="error" *ngIf="password.errors?.required"> Password is Required!!</span>
+                    
+                   </div>
+                   </div>
+                   
+            
+            <div>
+                <button class="btn-primary">Login</button>
+            </div>
+          
+</div>
+        </form>
+        </div>

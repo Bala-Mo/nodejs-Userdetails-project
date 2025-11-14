@@ -1,0 +1,28 @@
+angular youtube channels:(VAP student )
+I)  www.vapstudent.in  then click on Blog for CLI commands
+
+
+
+
+
+*********************Angular **************
+ Data Binding :
+
+data binding = communications
+ string interpolation({{ data}})
+property  binding([property] = "data")
+
+event binding((event) = "expression")
+teo way binding ([(ngModel)]= "data")
+
+
+string interpolation : if you want to print some text in templates(html)
+use string interpolation
+
+if we want to change some property being in html element use property binding
+
+dont mix property binding and  string interpolation
+
+
+event binding :
+Important: For events, you don't bind to onclick but only to click (=> (click)).
